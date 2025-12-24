@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroPro - Boutique d'Électroménager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Bannière Black Friday -->
+    <div class="black-friday-banner" id="blackFridayBanner">
+        <div class="container">
+            <span class="flash-icon">⚡</span>
+            <strong>BLACK FRIDAY - Jusqu'à -50% sur tous les appareils!</strong>
+            <span class="flash-icon">⚡</span>
+            <button class="close-banner" id="closeBanner">&times;</button>
+        </div>
+    </div>
+
+    <!-- Header et Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-home"></i> ElectroPro</h1>
+                <p>Votre expert en électroménager</p>
+            </div>
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#produits" class="nav-link">Produits</a></li>
+                    <li><a href="#temoignages" class="nav-link">Témoignages</a></li>
+                    <li><a href="#inscription" class="nav-link">Offre Spéciale</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Accueil -->
+        <section id="accueil" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Équipez votre maison avec les meilleurs appareils électroménagers</h2>
+                    <p>Découvrez notre sélection d'appareils haute performance aux prix les plus compétitifs du marché. Qualité garantie et livraison rapide.</p>
+                    <a href="#produits" class="cta-button">Découvrir nos produits</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/img1.jpg"  alt="Cuisine moderne équipée">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Produits -->
+        <section id="produits" class="products-section">
+            <div class="container">
+                <h2>Nos Produits Phares</h2>
+                <p class="section-subtitle">Découvrez notre gamme complète d'électroménagers</p>
+                
+                <div class="products-filter">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="cuisine">Cuisine</button>
+                    <button class="filter-btn" data-filter="lavage">Lavage</button>
+                    <button class="filter-btn" data-filter="froid">Appareils de froid</button>
+                </div>
+                
+                <div class="products-grid">
+                    <!-- Congélateur -->
+                    <div class="product-card" data-category="froid">
+                        <div class="product-image">
+                            <img src="images/congel2.jpg" alt="Congélateur">
+                            <span class="product-badge">Promotion</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Congélateur Armoire</h3>
+                            <p class="product-description">Capacité 250L, classe énergétique A++, fonction super gel, alarme de température.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-snowflake"></i> -24°C</span>
+                                <span><i class="fas fa-box"></i> 250L</span>
+                                <span><i class="fas fa-bolt"></i> A++</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">349.900 FCFA</span>
+                                <span class="old-price">399.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="congelateur">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Réfrigérateur -->
+                    <div class="product-card" data-category="froid">
+                        <div class="product-image">
+                            <img src="images/frigo1.jpg" alt="Réfrigérateur">
+                        </div>
+                        <div class="product-info">
+                            <h3>Réfrigérateur Combiné</h3>
+                            <p class="product-description">Double porte, distributeur d'eau et de glaçons, technologie No Frost, 350L.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-tint"></i> Distributeur eau</span>
+                                <span><i class="fas fa-box"></i> 350L</span>
+                                <span><i class="fas fa-bolt"></i> A+++</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">459.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="frigo">Voir détails</button>
+                        </div>
+                    </div>
+                     <!-- climatiseur -->
+                    <div class="product-card" data-category="froid">
+                        <div class="product-image">
+                            <img src="images/climatiseur.jpg" alt="Climatiseur">
+                        </div>
+                        <div class="product-info">
+                            <h3>Climatiseur</h3>
+                            <p class="product-description">Climatiseur 18000 BTU, 120V, fonction ventilateur, contrôle à distance.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-tint"></i> Rafraîchis</span>
+                                <span><i class="fas fa-box"></i> 350°C</span>
+                                <span><i class="fas fa-bolt"></i> A+++</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">179.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="frigo">Voir détails</button>
+                        </div>
+                    </div>
+                    <!-- Micro-ondes -->
+                    <div class="product-card" data-category="cuisine">
+                        <div class="product-image">
+                            <img src="images/micro-onde.jpg" alt="Micro-ondes">
+                        </div>
+                        <div class="product-info">
+                            <h3>Four Micro-ondes</h3>
+                            <p class="product-description">25L, 800W, 10 niveaux de puissance, fonction grill, programmation numérique.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-fire"></i> Grill</span>
+                                <span><i class="fas fa-box"></i> 25L</span>
+                                <span><i class="fas fa-bolt"></i> 800W</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">79.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="microonde">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Cuisinière -->
+                    <div class="product-card" data-category="cuisine">
+                        <div class="product-image">
+                            <img src="images/cusiniere6 feux.jpg" alt="Cuisinière">
+                            <span class="product-badge">Nouveau</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Cuisinière 6 Feux</h3>
+                            <p class="product-description">Gaz + électricité, four multifonctions, minuterie, verre trempé.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-fire"></i> 6 brûleurs</span>
+                                <span><i class="fas fa-thermometer-half"></i> Thermostat</span>
+                                <span><i class="fas fa-clock"></i> Minuterie</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">129.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="cuisiere">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Bouilloire -->
+                    <div class="product-card" data-category="cuisine">
+                        <div class="product-image">
+                            <img src="images/bouilloir2.jpg" alt="Bouilloire">
+                        </div>
+                        <div class="product-info">
+                            <h3>Bouilloire Électrique</h3>
+                            <p class="product-description">1.7L, arrêt automatique, indication du niveau d'eau, base rotative à 360°.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-tint"></i> 1.7L</span>
+                                <span><i class="fas fa-power-off"></i> Auto-off</span>
+                                <span><i class="fas fa-bolt"></i> 2200W</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">24.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="bouilloir">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Machine à café -->
+                    <div class="product-card" data-category="cuisine">
+                        <div class="product-image">
+                            <img src="images/cafée.jpg" alt="Machine à café">
+                        </div>
+                        <div class="product-info">
+                            <h3>Machine à Café Automatique</h3>
+                            <p class="product-description">15 bars, mousseur à lait intégré, programmable, pour café grain ou moulu.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-coffee"></i> Grains/moulu</span>
+                                <span><i class="fas fa-tint"></i> Mousseur lait</span>
+                                <span><i class="fas fa-sliders-h"></i> 15 bars</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">189.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="cafe">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Machine à laver -->
+                    <div class="product-card" data-category="lavage">
+                        <div class="product-image">
+                            <img src="images/lave linge.jpg" alt="Machine à laver">
+                        </div>
+                        <div class="product-info">
+                            <h3>Machine à Laver 8kg</h3>
+                            <p class="product-description">Frontale, classe A+++, 1400 tours/min, programmes automatiques, silencieuse.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-weight"></i> 8kg</span>
+                                <span><i class="fas fa-tachometer-alt"></i> 1400tr</span>
+                                <span><i class="fas fa-bolt"></i> A+++</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">329.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="lavage">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Lave-vaisselle -->
+                    <div class="product-card" data-category="lavage">
+                        <div class="product-image">
+                            <img src="images/vaisselle.jpg" alt="Lave-vaisselle">
+                        </div>
+                        <div class="product-info">
+                            <h3>Lave-vaisselle 12 Couverts</h3>
+                            <p class="product-description">Eco, programmes rapides, séchage par condensation, panier réglable.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-utensils"></i> 12 couverts</span>
+                                <span><i class="fas fa-leaf"></i> Eco</span>
+                                <span><i class="fas fa-bolt"></i> A++</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">279.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="vaisselle">Voir détails</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Airfryer -->
+                    <div class="product-card" data-category="cuisine">
+                        <div class="product-image">
+                            <img src="images/airfryer.jpg" alt="Airfryer">
+                            <span class="product-badge">Populaire</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Friteuse sans Huile</h3>
+                            <p class="product-description">5.5L, 1700W, 8 programmes pré-réglés, écran numérique, facile à nettoyer.</p>
+                            <div class="product-features">
+                                <span><i class="fas fa-box"></i> 5.5L</span>
+                                <span><i class="fas fa-sliders-h"></i> 8 programmes</span>
+                                <span><i class="fas fa-bolt"></i> 1700W</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">89.900 FCFA</span>
+                            </div>
+                            <button class="product-btn" data-product="airfryer">Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cta-container">
+                    <a href="#inscription" class="cta-button">Recevez nos offres exclusives</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Témoignages -->
+        <section id="temoignages" class="testimonials-section">
+            <div class="container">
+                <h2>Ce Que Disent Nos Clients</h2>
+                <p class="section-subtitle">Découvrez les expériences de nos clients satisfaits</p>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="client-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="client-info">
+                                <h4>Marie Diop</h4>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"J'ai acheté un réfrigérateur et une machine à laver. La qualité est exceptionnelle et le service après-vente est très réactif. Je recommande vivement ElectroPro!"</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="client-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="client-info">
+                                <h4>Paul Ndiaye</h4>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Ma nouvelle cuisinière est parfaite. Livraison rapide et installation professionnelle. Les prix sont très compétitifs par rapport aux autres magasins."</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="client-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="client-info">
+                                <h4>Amina Sow</h4>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"L'airfryer a changé ma façon de cuisiner. Plus sain et tellement pratique! Merci pour les conseils avisés de l'équipe qui m'a aidé à faire le bon choix."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Inscription (Page de destination marketing) -->
+        <section id="inscription" class="subscription-section">
+            <div class="container">
+                <div class="subscription-content">
+                    <h2>Ne Manquez Pas Nos Offres Exclusives!</h2>
+                    <p>Inscrivez-vous dès maintenant pour recevoir:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Nos promotions en avant-première</li>
+                        <li><i class="fas fa-check"></i> Des conseils d'entretien pour vos appareils</li>
+                        <li><i class="fas fa-check"></i> Un guide d'achat personnalisé</li>
+                        <li><i class="fas fa-check"></i> 10% de réduction sur votre premier achat</li>
+                    </ul>
+                    
+                    <form id="subscriptionForm" class="subscription-form">
+                        <div class="form-group">
+                            <input type="text" id="subsName" placeholder="Votre nom complet" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="subsEmail" placeholder="Votre adresse email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="subsPhone" placeholder="Votre numéro de téléphone">
+                        </div>
+                        <div class="form-group">
+                            <select id="subsInterest" required>
+                                <option value="" disabled selected>Quel produit vous intéresse?</option>
+                                <option value="froid">Appareils de froid</option>
+                                <option value="cuisine">Électroménager cuisine</option>
+                                <option value="lavage">Machines à laver/lave-vaisselle</option>
+                                <option value="all">Tous les produits</option>
+                            </select>
+                        </div>
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="subsConsent" required>
+                            <label for="subsConsent">J'accepte de recevoir des offres promotionnelles et des conseils</label>
+                        </div>
+                        <button type="submit" class="cta-button">M'inscrire maintenant</button>
+                    </form>
+                </div>
+                <div class="subscription-image">
+                    <img src="images/déménangement.jpg" alt="Promotion spéciale">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Contactez-Nous</h2>
+                <p class="section-subtitle">Une question? Notre équipe est à votre écoute</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Nos Coordonnées</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>123 Avenue Blaise Diagne, Dakar, Sénégal</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+221 33 123 45 67</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@electropro.sn</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Horaires d'ouverture</h4>
+                                <p>Lun-Sam: 8h-20h<br>Dimanche: 9h-13h</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="contactName" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="contactPhone" placeholder="Votre téléphone" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="contactSubject" required>
+                                <option value="" disabled selected>Sujet de votre message</option>
+                                <option value="info">Demande d'information</option>
+                                <option value="quote">Demande de devis</option>
+                                <option value="support">Support technique</option>
+                                <option value="other">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" rows="5" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3><i class="fas fa-home"></i> ElectroPro</h3>
+                    <p>Votre partenaire de confiance pour tous vos besoins en électroménager depuis 2010.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Catégories</h4>
+                    <ul>
+                        <li><a href="#produits">Réfrigération</a></li>
+                        <li><a href="#produits">Cuisine</a></li>
+                        <li><a href="#produits">Lavage</a></li>
+                        <li><a href="#produits">Petits appareils</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#produits">Produits</a></li>
+                        <li><a href="#temoignages">Témoignages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Livraison rapide</li>
+                        <li>Installation professionnelle</li>
+                        <li>Garantie 2 ans</li>
+                        <li>Service après-vente</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 ElectroPro. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modale de détails produit -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-content" id="modalContent">
+                <!-- Contenu de la modale sera injecté via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modale de confirmation -->
+    <div class="modal-overlay" id="confirmationModal">
+        <div class="modal confirmation-modal">
+            <button class="modal-close" id="confirmationClose">&times;</button>
+            <div class="modal-content">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3 id="confirmationTitle">Inscription réussie!</h3>
+                <p id="confirmationMessage">Merci pour votre inscription. Vous recevrez bientôt nos offres exclusives.</p>
+                <button class="cta-button" id="confirmationOk">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Appel à l'action fixe -->
+    <div class="fixed-cta">
+        <a href="#contact" class="cta-button">
+            <i class="fas fa-phone-alt"></i> Contactez-nous
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
